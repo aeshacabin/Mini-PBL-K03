@@ -62,6 +62,4 @@ Mini-PBL-K03/
 ├── Proposal/
 ├── Flowchart/
 ├── Pseudocode/
-├── Design/
-├── SourceCode/
-└── Documents/
+└── Lembar Kerja Masalah/
