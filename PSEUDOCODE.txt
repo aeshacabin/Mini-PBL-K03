@@ -1,0 +1,30 @@
+ALGORITMA Oversharing_Detective
+
+INPUT
+- Nama
+- Status
+- Jurusan dan Prodi (khusus mahasiswa)
+- Skenario
+- Foto
+- Caption
+- Detail Privasi
+
+PROSES
+1. Validasi identitas pengguna
+2. Pilih skenario
+3. Tampilkan briefing
+4. Pilih foto (maksimal 3)
+5. Pilih caption
+6. Atur detail privasi
+7. Tampilkan preview postingan
+8. Konfirmasi posting
+9. Analisis informasi yang bocor
+10. Hitung skor risiko
+11. Tentukan peringkat pengguna
+12. Tampilkan hasil dan rekomendasi
+
+OUTPUT
+- Skor akhir
+- Peringkat pengguna
+- Informasi yang berpotensi bocor
+- Rekomendasi postingan yang lebih aman
